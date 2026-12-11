@@ -10,7 +10,7 @@ Word documents for **SETTIHALLI Station** (Indian Railways):
 
 Instead of manually filling Word templates every month, you enter the month,
 expenses, vouchers, and worker attendance in a browser UI, and the app fills
-the existing `.docx` templates and hands you both files to download.
+the existing `.docx` templates and hands you both files to download
 
 ---
 
